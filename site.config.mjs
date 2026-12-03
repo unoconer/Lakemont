@@ -40,10 +40,10 @@ export default {
      */
     locationType: 'office',
     address: {
-      streetAddress: null, // TODO: full address to be provided
+      streetAddress: '1200 W 35th St, Suite 4F4014', // real, staffed office
       addressLocality: 'Chicago',
       addressRegion: 'IL',
-      postalCode: null,
+      postalCode: '60609',
       addressCountry: 'US',
     },
     geo: null, // real coordinates of the office only

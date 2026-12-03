@@ -8,7 +8,7 @@ Run `node build.mjs` to see what's still missing. Nothing on the site has been i
 - [x] Phone: **(872) 206-3350**
 - [x] Site URL: `https://lakemont.kevin-c4h.workers.dev`
 - [x] Hours: **Monday–Friday, 9:00 AM – 5:00 PM (Central Time)**, office meetings by appointment
-- [x] Business type: **storefront office** at **[street address, Chicago, IL ZIP — to be provided]** (Google Business Profile "Local store")
+- [x] Business type: **storefront office** at **1200 W 35th St, Suite 4F4014, Chicago, IL 60609** (Google Business Profile "Local store")
 - [x] Services confirmed: plan setup, records and valuations, Form 5500-EZ preparation, ongoing
       support, Self-Directed and Solo 401(k) education, and office meetings
 - [x] Role: administrative support alongside the client's plan provider, at the sponsor's

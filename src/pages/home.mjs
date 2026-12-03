@@ -6,18 +6,18 @@ const EDU = SERVICES.filter((s) => s.group === 'education');
 
 const faqs = [
   { q: 'What does Lakemont do?', a: '<p>Lakemont provides administrative support and education for Solo and self-directed 401(k) plans: setup alongside the provider you choose, plan records and year-end values, Form 5500-EZ preparation, and year-round help. You remain the plan sponsor and make every decision.</p>' },
-  { q: 'Where do we meet?', a: '<p>At the Lakemont office in Chicago, Monday through Friday, by appointment. If you’d rather talk first, we’re happy to start with a phone call.</p>' },
+  { q: 'Where do we meet?', a: '<p>At the Lakemont office at 1200 West 35th Street, Suite 4F4014, in Chicago, Monday through Friday, by appointment. If you’d rather talk first, we’re happy to start with a phone call.</p>' },
   { q: 'Do you pick or recommend investments?', a: '<p>No. Investment decisions are yours. We keep the plan’s paperwork in order and explain the rules that apply.</p>' },
   { q: 'Do you hold my retirement money?', a: '<p>No. Plan assets stay in accounts titled to your plan at the institutions you choose. We never hold, move or invest plan money.</p>' },
   { q: 'Who can open a Solo 401(k)?', a: '<p>Generally a business with self-employment or business income and no eligible employees besides the owners and their spouses. Sole proprietors, LLCs, partnerships and corporations can all qualify; hiring can change that.</p>' },
   { q: 'When is Form 5500-EZ required?', a: '<p>Generally for any year a one-participant plan’s total assets exceed $250,000 at year-end, and always in the plan’s final year. For calendar-year plans it’s generally due July 31, extendable with Form 5558.</p>' },
   { q: 'What can a self-directed 401(k) hold?', a: '<p>What the plan document permits and federal law doesn’t prohibit — commonly real estate, private loans, private company interests, qualifying bullion and public securities. Collectibles are out, and dealings with “disqualified persons” such as you or close family are prohibited.</p>' },
   { q: 'Is this investment, legal or tax advice?', a: '<p>No. It’s administrative support and general education. For individualized advice, consult a licensed financial professional, CPA or attorney — we’ll gladly coordinate with yours.</p>' },
-  { q: 'How do I get started?', a: cfg.form.webhookUrl ? `<p>${B.phone ? `Call ${phoneHtml()} or use` : 'Use'} the <a href="#contact">meeting request form</a> below.</p>` : `<p>Call ${phoneHtml()}, Monday through Friday, 9:00 AM to 5:00 PM. We’ll set a time to meet at our Chicago office. Details are in the <a href="#contact">contact section</a> below.</p>` },
+  { q: 'How do I get started?', a: cfg.form.webhookUrl ? `<p>${B.phone ? `Call ${phoneHtml()} or use` : 'Use'} the <a href="#contact">meeting request form</a> below.</p>` : `<p>Call ${phoneHtml()}, Monday through Friday, 9:00 AM to 5:00 PM. We’ll set a time to meet at our 35th Street office. Details are in the <a href="#contact">contact section</a> below.</p>` },
 ];
 
 const STEPS = [
-  ['Book a visit', 'Call or send the form, and we’ll set a time at our office — or start with a short phone call.'],
+  ['Book a visit', 'Call or send the form, and we’ll set a time at our 35th Street office — or start with a short phone call.'],
   ['Survey the landscape', 'We review your business, any existing plan, and where you’d like support.'],
   ['Agree the scope', 'In writing: what we handle, what your provider handles, and what stays with you.'],
   ['Set it up right', 'New plan: setup with your provider. Existing plan: records gathered and gaps closed.'],
@@ -48,7 +48,7 @@ export default {
     <div class="hero__copy">
       <p class="kicker kicker--light">Chicago, Illinois · ${esc(B.tagline)}</p>
       <h1 id="hero-h">A clear horizon for your <em><span class="nw">self-directed</span> 401(k).</em></h1>
-      <p class="hero__lead">Lakemont helps Chicago business owners and self-employed professionals set up and run Solo and self-directed 401(k) plans — careful records, Form 5500-EZ handled on schedule, and plain answers. Visit us at our Chicago office, by appointment.</p>
+      <p class="hero__lead">Lakemont helps Chicago business owners and self-employed professionals set up and run Solo and self-directed 401(k) plans — careful records, Form 5500-EZ handled on schedule, and plain answers. Visit us at our office on West 35th Street.</p>
       <div class="btn-row">
         <a class="btn btn--accent btn--lg" href="#contact">Book an Office Visit</a>
         ${B.phone ? `<a class="btn btn--glass btn--lg" href="${phoneHref()}">${icon('phone')} ${esc(B.phone)}</a>` : `<a class="btn btn--glass btn--lg" href="#services">See services</a>`}
@@ -157,7 +157,7 @@ export default {
       <p class="kicker">About Lakemont</p>
       <h2 id="about-h">Named for the lake and the city above it</h2>
       <p class="lead">Chicago rises straight up from the edge of Lake Michigan — a steady, open horizon on one side and a city built to last on the other. Lakemont brings that same combination to your retirement plan: a clear view of what’s ahead, solid records underneath, deadlines met, and straight answers.</p>
-      <p>We work with consultants, trading and tech founders, clinicians, tradespeople, real estate investors and small firms across Chicago and Cook County, with meetings at our office by appointment.</p>
+      <p>We work with consultants, trading and tech founders, clinicians, tradespeople, real estate investors and small firms across Chicago and Cook County, with meetings at our 35th Street office by appointment.</p>
       <ul class="standards">
         <li><strong>Clear scope.</strong> We agree up front what we handle and what stays with you and your provider.</li>
         <li><strong>Your decisions stay yours.</strong> We aren’t a fiduciary, trustee, custodian, registered investment adviser or broker-dealer, and we don’t give legal or tax advice.</li>
@@ -168,11 +168,11 @@ export default {
   </div>
 </section>
 
-${ctaBand({ heading: 'Bring your plan questions to the office.', text: 'Book a visit with Lakemont in Chicago — new plan or existing one.', button: 'Book an Office Visit' })}
+${ctaBand({ heading: 'Bring your plan questions to 35th Street.', text: 'Book a visit with Lakemont in Chicago — new plan or existing one.', button: 'Book an Office Visit' })}
 
 <section class="section" id="contact" aria-labelledby="contact-h">
   <div class="container">
-    <div class="head"><p class="kicker">Visit &amp; contact</p><h2 id="contact-h">Book an office visit</h2><p>${cfg.form.webhookUrl ? 'Send a few details and we’ll call to set a time at our Chicago office.' : 'Call us to set a time at our Chicago office. Meetings are by appointment, Monday through Friday.'}</p></div>
+    <div class="head"><p class="kicker">Visit &amp; contact</p><h2 id="contact-h">Book an office visit</h2><p>${cfg.form.webhookUrl ? 'Send a few details and we’ll call to set a time at our 35th Street office.' : 'Call us to set a time at our 35th Street office. Meetings are by appointment, Monday through Friday.'}</p></div>
   </div>
   ${contactBlock()}
 </section>

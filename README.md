@@ -33,7 +33,7 @@ and won't send. Setup steps: `docs/N8N-FORM-SETUP.md`.
 
 ## Office
 
-**[street address — to be provided], Chicago, IL** (storefront office). Phone: **(872) 206-3350**.
+**1200 W 35th St, Suite 4F4014, Chicago, IL 60609** (storefront office). Phone: **(872) 206-3350**.
 
 ## Structure
 
