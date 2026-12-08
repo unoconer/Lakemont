@@ -67,7 +67,6 @@ function footer() {
     <p><strong>Important information.</strong> ${esc(B.publicName)} provides educational information and administrative support for retirement plans. We are not a plan fiduciary, custodian or trustee. Nothing on this website is individualized investment, legal, tax or accounting advice, an offer to buy or sell any security, or a recommendation of any investment. All investments involve risk, including loss of principal. Retirement plan rules and eligibility requirements apply and change over time. Consult qualified, appropriately licensed professionals about your circumstances. <a href="/disclosures/">Full disclosures</a>.</p>
   </div>
   <div class="container footer__bottom">
-    <p>Cloudflare deployment test 1 - December 8, 2026</p>
     <p>&copy; ${new Date().getFullYear()} ${esc(B.publicName)}. All rights reserved.</p>
     <ul>
       <li><a href="/privacy-policy/">Privacy Policy</a></li>
