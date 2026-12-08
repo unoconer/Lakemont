@@ -15,7 +15,7 @@
 export default {
   site: {
     url: 'https://lakemont.kevin-c4h.workers.dev', // no trailing slash — confirm after first Cloudflare deploy
-    googleSiteVerification: null, // Search Console HTML-tag "content" value
+    googleSiteVerification: '-dhxzLZblDQWPsNT9h6bzmHz-Qy85yBB4wjeIgdwItA', // Search Console HTML-tag "content" value
     locale: 'en_US',
     language: 'en-US',
   },
